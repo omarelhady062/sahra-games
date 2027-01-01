@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>السلطانية</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../lib/ui.css">
+<script src="../lib/qrcode.js"></script>
+<style>
+body{--bg:#25b1cf;--on:#10242b}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,50px);align-items:center}
+.two img{width:min(100%,520px);margin:auto}
+.who.pickme{cursor:pointer}.list li.now{background:var(--on);color:#fff}
+.sheet{display:grid;gap:12px;align-content:start}
+.g4{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.wd{border:0;border-radius:16px;background:#fff;color:#1b1b22;font-weight:800;font-size:16px;line-height:1.35;min-height:62px;padding:8px}.wd.on{background:#10242b;color:#fff}.wd.done{opacity:.35;text-decoration:line-through}
+.lv{display:flex;justify-content:space-between;font-weight:800}.sheet section.off{opacity:.4;pointer-events:none}
+.no{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.no b{background:#f0473a;color:#fff;border-radius:14px;padding:6px 16px}
+.phone .word{font-size:clamp(34px,10vw,54px)}
+.steps{display:flex;gap:10px}.steps span{border-radius:14px;background:#ffffff55;padding:6px 18px;font-weight:800}.steps .ok{background:#12a374;color:#fff}.steps .no1{background:#f0473a;color:#fff}.steps .cur{background:#10242b;color:#fff}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main id="ui"></main>
+<script type="module" src="bowl.js"></script>
+</body>
+</html>
