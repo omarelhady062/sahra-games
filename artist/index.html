@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>الرسام المزيف</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../lib/ui.css">
+<script src="../lib/qrcode.js"></script>
+<style>
+body{--bg:#ff9dbb;--on:#1b1b22}
+.desk{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,50px);align-items:center}
+.paper{height:min(84vh,62vw);aspect-ratio:1;background:#fff;border-radius:30px;box-shadow:0 24px 60px #7a1f3c40}
+.side{display:grid;gap:20px}
+.phone canvas{width:min(100%,62vh);aspect-ratio:1;margin:auto;background:#fff;border-radius:24px;touch-action:none}
+.pen{display:grid;gap:12px;align-content:start}
+.dot{display:inline-block;width:.7em;height:.7em;border-radius:50%;vertical-align:middle;margin-inline-end:.3em}
+</style>
+</head>
+<body>
+<main id="ui"></main>
+<script type="module" src="artist.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>بوم</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17171d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="../lib/ui.css">
+<style>
+body{--bg:#17171d;--on:#fff;transition:background .25s}
+#ui{max-width:620px;width:100%;margin:auto}
+.b{display:grid;grid-template-rows:auto 1fr auto;gap:16px;min-height:100%;text-align:center}
+.q{font-weight:800;font-size:clamp(34px,10.5vw,60px);line-height:1.3;align-self:center;text-wrap:balance}
+.bomb{width:min(64vw,36vh);margin:auto;animation:sh var(--s,1s) infinite}@keyframes sh{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg) scale(1.04)}}
+.go{background:#f0473a;color:#fff}.themes{justify-content:center}.chip{min-height:44px;padding:7px 15px;font-size:16px}
+.bang{font-size:clamp(90px,30vw,200px);font-weight:800;line-height:1;animation:bang .5s cubic-bezier(.2,2,.4,1) both}@keyframes bang{from{transform:scale(.1) rotate(-20deg)}}
+</style>
+</head>
+<body>
+<main id="ui"></main>
+<script type="module" src="boom.js"></script>
+</body>
+</html>
